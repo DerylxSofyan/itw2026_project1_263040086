@@ -6,16 +6,14 @@
 - Live : http://derylso.my.id
 
 ## Deskripsi
-Penjelasan singkat tentang website ini.
-
-## Client brief (khusus Project 2)
+Website Portofolio Deryl Sofyan bermodalkan HTML & CSS, isi dari web ini ada Latar Belakang Mahasiswa, Pengalaman, Juga beberapa akses untuk kontak dengan mahasiswa terkait.
 
 ## Desain
-- Palet warna : ... (dan alasannya)
-- Font : ... (dan alasannya)
+- Palet warna : ... (Seamless kaya Artstyle/Style Brand Apple/Samsung, Enak diliat, Experiencenya juga dapet dan nyaman di mata)
+- Font : ... (yang paling match dan paling compact untuk sebuah Web Portofolio yang saya buat, saya juga terbiasa pake font tersebut karena paling nyaman dimata )
 
 ## Kredit aset
-- Foto hero oleh ... dari Unsplash (link)
+-
 
 ## AI Log (lihat Bagian 5)
 
