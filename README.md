@@ -1,26 +1,24 @@
-# Portofolio 263040086
+# Web Portofolio Deryl Sofyan
 
-•  Nama : Deryl Sofyan
-•  NIM : 263040086
-•  Kelas: kelas B
-•  Live : derylso.my.id
+- Nama : Deryl Sofyan
+- NIM : 263040086
+- Kelas : B
+- Live : http://derylso.my.id
 
 ## Deskripsi
+Penjelasan singkat tentang website ini.
 
-Web HTML + CSS, Portofolio berisikan Sekilas data diri, Kemampuan, dan Latar Belakang Saya, dengan style yang menyerupai tone warna brand Apple.
+## Client brief (khusus Project 2)
 
 ## Desain
-
-•  Palet warna : #f8f8f8, #e9eaec
-•  Font : Poppins, Monsterrat.
+- Palet warna : ... (dan alasannya)
+- Font : ... (dan alasannya)
 
 ## Kredit aset
+- Foto hero oleh ... dari Unsplash (link)
 
--
+## AI Log (lihat Bagian 5)
 
-## AI Log
-
-| Tanggal    | Tool   | Untuk apa              | Yang saya ambil            |
-| ---------- | ------ | ---------------------- | -------------------------- |
-
-## Bonus yang diklaim
+## Bonus yang diklaim (lihat Bagian 8)
+- Dark mode: css/style.css, baris 120–160
+- Lighthouse
