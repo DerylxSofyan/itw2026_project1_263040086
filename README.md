@@ -3,7 +3,7 @@
 •  Nama : Deryl Sofyan
 •  NIM : 263040086
 •  Kelas: kelas B
-•  Live :
+•  Live : derylso.my.id
 
 ## Deskripsi
 
