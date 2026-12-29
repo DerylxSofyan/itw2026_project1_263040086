@@ -1,168 +1,519 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portofolio mahasiswa Teknik Informatika.">
-  <title>Portofolio — Mahasiswa Teknik Informatika</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-  <div class="container">
-    <div class="nav-wrap">
-      <nav>
-        <a class="brand" href="#home">PORTOFOLIO<span> / 2026</span></a>
-        <div class="nav-links">
-          <a href="#about">Tentang</a>
-          <a href="#skills">Keahlian</a>
-          <a href="#projects">Proyek</a>
-          <a href="#contact">Kontak</a>
-        </div>
-      </nav>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portofolio mahasiswa Teknik Informatika."
+    />
+    <title>Portofolio — Mahasiswa Teknik Informatika</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Saklar tema: harus paling atas di body, sebelum .container -->
+    <input
+      type="checkbox"
+      id="theme-toggle"
+      class="theme-toggle"
+      aria-label="Mode gelap"
+    />
+
+    <div class="container">
+      <div class="nav-wrap">
+        <nav>
+          <a class="brand" href="#home">PORTOFOLIO<span> / 2026</span></a>
+          <div class="nav-right">
+            <div class="nav-links">
+              <a href="#about">Tentang</a>
+              <a href="#skills">Keahlian</a>
+              <a href="#projects">Proyek</a>
+              <a href="#contact">Kontak</a>
+            </div>
+            <label for="theme-toggle" class="switch" title="Ganti tema">
+              <span class="switch-icon switch-sun">☀</span>
+              <span class="switch-icon switch-moon">☾</span>
+              <span class="switch-knob"></span>
+            </label>
+          </div>
+        </nav>
+      </div>
+
+      <main>
+        <header class="hero" id="home">
+          <div class="hero-main">
+            <div class="eyebrow">Mahasiswa · Informatika</div>
+            <h1>
+              Halo, saya <span>Deryl.</span><br />Belajar, membangun,<br />dan
+              terus berkembang.
+            </h1>
+            <p class="intro">
+              Saya mahasiswa Teknik Informatika yang tertarik pada teknologi,
+              pengembangan web, dan keamanan siber. Saat ini saya berfokus
+              membangun fondasi pemrograman serta mengembangkan proyek-proyek
+              kecil.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-dark" href="#projects">Lihat proyek</a>
+              <a class="button button-light" href="#contact">Hubungi saya</a>
+            </div>
+          </div>
+          <aside class="profile-card">
+            <!-- Tempat foto. Ganti src dengan file fotomu, misalnya img/foto.jpg -->
+            <div class="avatar">
+              <!-- <img src="img/foto.jpg" alt="Foto Deryl"> -->
+              <span class="avatar-placeholder">D</span>
+            </div>
+            <div class="profile-info">
+              <h2>Deryl</h2>
+              <p>Informatics Engineering Student</p>
+              <p>Bandung, Indonesia</p>
+            </div>
+          </aside>
+        </header>
+
+        <section id="about">
+          <div class="section-heading">
+            <h2>Tentang saya</h2>
+            <p>01 / Pengenalan</p>
+          </div>
+          <div class="about-grid">
+            <div class="section-card">
+              <div class="mini-label">Sedikit Tentang Saya</div>
+              <p>
+                Saya adalah seorang mahasiswa Teknik Informatika yang tertarik
+                pada teknologi, pengembangan web, dan keamanan siber. Saya
+                senang belajar hal-hal baru dan menerapkannya dalam
+                proyek-proyek kecil.
+              </p>
+              <div class="focus-list">
+                <span class="tag">Web Development</span>
+                <span class="tag">Cyber Security</span>
+                <span class="tag">UI/UX Design</span>
+                <span class="tag">Graphic Design</span>
+                <span class="tag">Google Workspace</span>
+                <span class="tag">Human Resources</span>
+              </div>
+            </div>
+            <div class="section-card">
+              <div class="mini-label">Tujuan</div>
+              <p>
+                Berdiri sebagai profesional yang kompeten dalam bidang teknologi
+                informasi dan dapat memberikan kontribusi positif dalam dunia
+                kerja.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section id="skills">
+          <div class="section-heading">
+            <h2>Pengalaman</h2>
+            <p>02 / Experience</p>
+          </div>
+          <div class="skills-grid">
+            <article class="skill-card accordion">
+              <input type="checkbox" id="acc-1" class="acc-toggle" />
+              <label for="acc-1" class="acc-head">
+                <img
+                  src="img/logo-diskominfo.png"
+                  alt="Logo Diskominfo Jabar"
+                  class="exp-logo"
+                  width="50"
+                  height="50"
+                />
+                <div class="exp-text">
+                  <small class="exp-date">Januari — Juni 2023</small>
+                  <span class="skill-number">PKL - DISKOMINFO JABAR</span>
+                  <h3>Web Development</h3>
+                </div>
+              </label>
+              <div class="acc-body">
+                <p>Web Development, Data Entry, Data Analysis.</p>
+              </div>
+            </article>
+
+            <article class="skill-card accordion">
+              <input type="checkbox" id="acc-2" class="acc-toggle" />
+              <label for="acc-2" class="acc-head">
+                <img
+                  src="img/logo-delta-tiga-media.png"
+                  alt="Logo PT Delta Tiga Media"
+                  class="exp-logo"
+                  width="50"
+                  height="50"
+                />
+                <div class="exp-text">
+                  <small class="exp-date">2023 — 2025</small>
+                  <span class="skill-number"
+                    >Dipekerjakan - PT DELTA TIGA MEDIA</span
+                  >
+                  <h3>Web Development</h3>
+                </div>
+              </label>
+              <div class="acc-body">
+                <p>
+                  Server Management, Database Administration, Article Writing,
+                  Web Development.
+                </p>
+              </div>
+            </article>
+
+            <article class="skill-card accordion">
+              <input type="checkbox" id="acc-3" class="acc-toggle" />
+              <label for="acc-3" class="acc-head">
+                <img
+                  src="img/logo-ontimebox.png"
+                  alt="Logo Ontimebox"
+                  class="exp-logo"
+                  width="50"
+                  height="50"
+                />
+                <div class="exp-text">
+                  <small class="exp-date">2026 — Sekarang</small>
+                  <span class="skill-number">Dipekerjakan - ONTIMEBOX</span>
+                  <h3>Sales Support &amp; Graphic Design</h3>
+                </div>
+              </label>
+              <div class="acc-body">
+                <p>
+                  Corel Draw, Adobe Photoshop, Adobe Illustrator, Google
+                  Workspace (Docs, Sheets, Slides)
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section id="projects">
+          <div class="section-heading">
+            <h2>Proyek pilihan</h2>
+            <p>03 / Selected works</p>
+          </div>
+          <div class="projects-grid">
+            <!-- PROYEK 01 -->
+            <article class="project-card">
+              <a class="project-visual" href="#lb-arsip">
+                <img
+                  src="img/proyek-arsip.jpg"
+                  alt="Tampilan sistem kearsipan Diskominfo"
+                  class="project-photo"
+                />
+                <span class="project-badge">PROJECT / 01</span>
+                <span class="project-hint">Klik untuk detail</span>
+              </a>
+              <div class="project-content">
+                <h3>Kearsipan Diskominfo</h3>
+                <p>
+                  Sistem kearsipan berbasis web dengan bahasa pemrograman PHP
+                  dan framework Laravel.
+                </p>
+                <span class="project-type">Web Development · Well Done</span>
+              </div>
+            </article>
+
+            <!-- PROYEK 02 -->
+            <article class="project-card">
+              <a class="project-visual" href="#lb-garage">
+                <img
+                  src="img/proyek-garage.jpg"
+                  alt="Tampilan game Garage Tycoon"
+                  class="project-photo"
+                />
+                <span class="project-badge">PROJECT / 02</span>
+                <span class="project-hint">Klik untuk detail</span>
+              </a>
+              <div class="project-content">
+                <h3>Garage Tycoon</h3>
+                <p>
+                  Konsep game simulasi bengkel berbasis web dengan fokus pada
+                  pengelolaan layanan, progres pemain, dan sistem ekonomi
+                  sederhana.
+                </p>
+                <span class="project-type">Game Development · In Progress</span>
+              </div>
+            </article>
+
+            <!-- PROYEK 03 -->
+            <article class="project-card">
+              <a class="project-visual" href="#lb-safenet">
+                <img
+                  src="img/proyek-safenet.jpg"
+                  alt="Tampilan game edukasi SafeNet"
+                  class="project-photo"
+                />
+                <span class="project-badge">PROJECT / 03</span>
+                <span class="project-hint">Klik untuk detail</span>
+              </a>
+              <div class="project-content">
+                <h3>Game Edukasi Digital</h3>
+                <p>
+                  Proyek game edukasi menggunakan Scratch untuk mengenalkan
+                  risiko judi online dan membantu pemain memahami perilaku
+                  digital yang lebih aman.
+                </p>
+                <span class="project-type">Scratch · Educational Project</span>
+              </div>
+            </article>
+
+            <!-- PROYEK 04 -->
+            <article class="project-card">
+              <a class="project-visual" href="#lb-smartbin">
+                <img
+                  src="img/proyek-smartbin.jpg"
+                  alt="Foto tong sampah otomatis Smart Bin"
+                  class="project-photo"
+                />
+                <span class="project-badge">PROJECT / 04</span>
+                <span class="project-hint">Klik untuk detail</span>
+              </a>
+              <div class="project-content">
+                <h3>Smart Bin: Tong Sampah Otomatis</h3>
+                <p>
+                  Tong sampah berbasis Arduino yang membuka tutupnya sendiri
+                  saat ada orang mendekat, jadi buang sampah tanpa perlu
+                  menyentuh tutupnya.
+                </p>
+                <span class="project-type">Arduino · IoT Project</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section id="education">
+          <div class="section-heading">
+            <h2>Pendidikan</h2>
+            <p>04 / Education</p>
+          </div>
+          <div class="education">
+            <div class="education-item">
+              <img
+                src="https://www.unpas.ac.id/wp-content/uploads/2016/10/Logo-Unpas.png"
+                alt="Logo Universitas Pasundan"
+                class="education-logo"
+                width="50"
+                height="50"
+              />
+              <div class="education-text">
+                <small>2026 — (Semester 1)</small>
+                <h3>Teknik Informatika</h3>
+                <p>Mahasiswa — Universitas Pasundan</p>
+              </div>
+            </div>
+            <div class="education-item">
+              <img
+                src="https://smkn2bandung.sch.id/wp-content/uploads/2024/12/SMK2-Logo-1-1.png"
+                alt="Logo SMK Negeri 2 Bandung"
+                class="education-logo"
+                width="50"
+                height="50"
+              />
+              <div class="education-text">
+                <small>2021-2024</small>
+                <h3>Rekayasa Perangkat Lunak</h3>
+                <p>SMK Negeri 2 Bandung</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="contact">
+          <div class="contact-card">
+            <div class="eyebrow">Let's connect</div>
+            <h2>Mari terhubung.</h2>
+            <!-- Ganti USERNAME_GITHUB dan USERNAME_LINKEDIN dengan punyamu -->
+            <div class="social-links">
+              <a
+                class="social-icon"
+                href="https://www.instagram.com/derylsof"
+                target="_blank"
+                rel="noopener"
+                aria-label="Instagram"
+                title="Instagram"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  width="20"
+                  height="20"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M12 2.16c3.2 0 3.58.01 4.85.07 3.25.15 4.77 1.69 4.92 4.92.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.15 3.23-1.66 4.77-4.92 4.92-1.27.06-1.64.07-4.85.07s-3.58-.01-4.85-.07c-3.26-.15-4.77-1.7-4.92-4.92-.06-1.27-.07-1.64-.07-4.85s.01-3.58.07-4.85C2.38 3.92 3.9 2.38 7.15 2.23 8.42 2.17 8.8 2.16 12 2.16ZM12 0C8.74 0 8.33.01 7.05.07 2.7.27.27 2.69.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.2 4.36 2.62 6.78 6.98 6.98C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c4.35-.2 6.78-2.62 6.98-6.98.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.2-4.35-2.62-6.78-6.98-6.98C15.67.01 15.26 0 12 0Zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32ZM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8Zm6.4-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88Z"
+                  />
+                </svg>
+              </a>
+              <a
+                class="social-icon"
+                href="https://github.com/USERNAME_GITHUB"
+                target="_blank"
+                rel="noopener"
+                aria-label="GitHub"
+                title="GitHub"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  width="20"
+                  height="20"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"
+                  />
+                </svg>
+              </a>
+              <a
+                class="social-icon"
+                href="https://www.linkedin.com/in/USERNAME_LINKEDIN"
+                target="_blank"
+                rel="noopener"
+                aria-label="LinkedIn"
+                title="LinkedIn"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  width="20"
+                  height="20"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"
+                  />
+                </svg>
+              </a>
+            </div>
+
+            <form
+              class="contact-form"
+              action="https://formspree.io/f/YOUR_FORM_ID"
+              method="POST"
+            >
+              <label for="name">Nama</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Nama kamu"
+                required
+              />
+
+              <label for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="email@contoh.com"
+                required
+              />
+
+              <label for="message">Pesan</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Tulis pesan kamu di sini"
+                required
+              ></textarea>
+
+              <input
+                type="text"
+                name="_gotcha"
+                class="hp"
+                tabindex="-1"
+                autocomplete="off"
+              />
+
+              <button type="submit" class="button button-dark">
+                Kirim pesan
+              </button>
+            </form>
+          </div>
+        </section>
+      </main>
+
+      <footer>© 2026 Deryl · Personal Portfolio</footer>
     </div>
 
-    <main>
-      <header class="hero" id="home">
-        <div class="hero-main">
-          <div class="eyebrow">Mahasiswa · Informatika</div>
-          <h1>Halo, saya <span>Deryl.</span><br>Belajar, membangun,<br>dan terus berkembang.</h1>
-          <p class="intro">Saya mahasiswa Teknik Informatika yang tertarik pada teknologi, pengembangan web, dan keamanan siber. Saat ini saya berfokus membangun fondasi pemrograman serta mengembangkan proyek-proyek kecil.</p>
-          <div class="hero-actions">
-            <a class="button button-dark" href="#projects">Lihat proyek</a>
-            <a class="button button-light" href="#contact">Hubungi saya</a>
-          </div>
-        </div>
-        <aside class="profile-card">
-          <div class="avatar">D</div>
-          <div class="profile-info">
-            <h2>Deryl</h2>
-            <p>Informatics Engineering Student</p>
-            <p>Bandung, Indonesia</p>
-          </div>
-        </aside>
-      </header>
-
-      <section id="about">
-        <div class="section-heading">
-          <h2>Tentang saya</h2>
-          <p>01 / Pengenalan</p>
-        </div>
-        <div class="about-grid">
-          <div class="section-card">
-            <div class="mini-label">Sedikit Tentang Saya</div>
-            <p>Saya adalah seorang mahasiswa Teknik Informatika yang tertarik pada teknologi, pengembangan web, dan keamanan siber. Saya senang belajar hal-hal baru dan menerapkannya dalam proyek-proyek kecil.</p>
-            <div class="focus-list">
-              <span class="tag">Web Development</span>
-              <span class="tag">Cyber Security</span>
-              <span class="tag">UI/UX Design</span>
-              <span class="tag">Graphic Design</span>
-              <span class="tag">Google Workspace</span>
-              <span class="tag">Human Resources</span>
-
-            </div>
-          </div>
-          <div class="section-card">
-            <div class="mini-label">Tujuan</div>
-            <p>Berdiri sebagai profesional yang kompeten dalam bidang teknologi informasi dan dapat memberikan kontribusi positif dalam dunia kerja.</p>
-          </div>
-        </div>
-      </section>
-
-      <section id="skills">
-        <div class="section-heading">
-          <h2>Pengalaman</h2>
-          <p>02 / Experience</p>
-        </div>
-        <div class="skills-grid">
-          <article class="skill-card">
-            <span class="skill-number">PKL - DISKOMINFO JABAR</span>
-            <h3>Web Development</h3>
-            <p>Web Development, Data Entry, Data Analysis.</p>
-          </article>
-          <article class="skill-card">
-            <span class="skill-number">Dipekerjakan - PT DELTA TIGA MEDIA</span>
-            <h3>Web Development</h3>
-            <p>Server Management, Database Administration, Article Writing, Web Development.</p>
-          </article>
-          <article class="skill-card">
-            <span class="skill-number">Dipekerjakan - ONTIMEBOX</span>
-            <h3>Sales Support & Graphic Design</h3>
-            <p>Corel Draw, Adobe Photoshop, Adobe Illustrator, Google Workspace (Docs, Sheets, Slides)</p>
-          </article>
-        </div>
-      </section>
-
-      <section id="projects">
-        <div class="section-heading">
-          <h2>Proyek pilihan</h2>
-          <p>03 / Selected works</p>
-        </div>
-        <div class="projects-grid">
-          <article class="project-card">
-            <div class="project-visual">
-              <span>PROJECT / 01</span>
-              <span class="visual-mark">Garage.</span>
-              <span>Game concept & development</span>
-            </div>
-            <div class="project-content">
-              <h3>Garage Tycoon</h3>
-              <p>Konsep game simulasi bengkel berbasis web dengan fokus pada pengelolaan layanan, progres pemain, dan sistem ekonomi sederhana.</p>
-              <span class="project-type">Game Development · In Progress</span>
-            </div>
-          </article>
-          <article class="project-card">
-            <div class="project-visual">
-              <span>PROJECT / 02</span>
-              <span class="visual-mark">SafeNet.</span>
-              <span>Educational game</span>
-            </div>
-            <div class="project-content">
-              <h3>Game Edukasi Digital</h3>
-              <p>Proyek game edukasi menggunakan Scratch untuk mengenalkan risiko judi online dan membantu pemain memahami perilaku digital yang lebih aman.</p>
-              <span class="project-type">Scratch · Educational Project</span>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section id="education">
-        <div class="section-heading">
-          <h2>Pendidikan</h2>
-          <p>04 / Education</p>
-        </div>
-<div class="education">
-  <div class="education-item">
-    <img src="https://www.unpas.ac.id/wp-content/uploads/2016/10/Logo-Unpas.png" alt="Logo Universitas Pasundan" class="education-logo" style="width: 50px; height: 50px;">
-    <div class="education-text">
-      <small>Current · 2026 — Present (Semester 1)</small>
-      <h3>Teknik Informatika</h3>
-      <p>Mahasiswa — Universitas Pasundan</p>
+    <!-- Lightbox proyek (CSS-only, pakai :target) -->
+    <div class="lightbox" id="lb-arsip">
+      <a href="#projects" class="lb-backdrop" aria-label="Tutup"></a>
+      <div class="lb-content">
+        <a href="#projects" class="lb-close" aria-label="Tutup">&times;</a>
+        <img
+          src="img/proyek-arsip.jpg"
+          alt="Tampilan sistem kearsipan Diskominfo"
+          class="lb-photo"
+        />
+        <h3>Kearsipan Diskominfo</h3>
+        <p>
+          Sistem kearsipan berbasis web dengan PHP dan framework Laravel, dibuat
+          saat PKL di Diskominfo Jabar.
+        </p>
+        <span class="project-type">Web Development · Well Done</span>
+      </div>
     </div>
-  </div class="education">
-          <div class="education-item">
-            <img src="https://smkn2bandung.sch.id/wp-content/uploads/2024/12/SMK2-Logo-1-1.png" alt="Logo SMK Negeri 2 Bandung" class="education-logo" style="width: 50px; height: 50px;">
-            <div class="education-text">
-              <small>Previous</small>
-              <h3>Rekayasa Perangkat Lunak</h3>
-              <p>SMK Negeri 2 Bandung</p>
-            </div>
-          </div>
-        </div>
-      </section>
 
-      <section id="contact">
-        <div class="contact-card">
-          <div class="eyebrow">Let's connect</div>
-          <h2>Mari terhubung.</h2>
-          <p>IG : @derylsof</p>
-          <a class="button button-dark" href="mailto:derylsofyan.my@gmail.com">Kirim email</a>
-        </div>
-      </section>
-    </main>
-    <footer>© 2026 Deryl · Personal Portfolio</footer>
-  </div>
-</body>
+    <div class="lightbox" id="lb-garage">
+      <a href="#projects" class="lb-backdrop" aria-label="Tutup"></a>
+      <div class="lb-content">
+        <a href="#projects" class="lb-close" aria-label="Tutup">&times;</a>
+        <img
+          src="img/proyek-garage.jpg"
+          alt="Tampilan game Garage Tycoon"
+          class="lb-photo"
+        />
+        <h3>Garage Tycoon</h3>
+        <p>
+          Game simulasi bengkel berbasis web. Fokusnya pengelolaan layanan,
+          progres pemain, dan sistem ekonomi sederhana.
+        </p>
+        <span class="project-type">Game Development · In Progress</span>
+      </div>
+    </div>
+
+    <div class="lightbox" id="lb-safenet">
+      <a href="#projects" class="lb-backdrop" aria-label="Tutup"></a>
+      <div class="lb-content">
+        <a href="#projects" class="lb-close" aria-label="Tutup">&times;</a>
+        <img
+          src="img/proyek-safenet.jpg"
+          alt="Tampilan game edukasi SafeNet"
+          class="lb-photo"
+        />
+        <h3>Game Edukasi Digital</h3>
+        <p>
+          Game edukasi dibuat dengan Scratch untuk mengenalkan risiko judi
+          online dan perilaku digital yang lebih aman.
+        </p>
+        <span class="project-type">Scratch · Educational Project</span>
+      </div>
+    </div>
+
+    <div class="lightbox" id="lb-smartbin">
+      <a href="#projects" class="lb-backdrop" aria-label="Tutup"></a>
+      <div class="lb-content">
+        <a href="#projects" class="lb-close" aria-label="Tutup">&times;</a>
+        <img
+          src="img/proyek-smartbin.jpg"
+          alt="Foto tong sampah otomatis Smart Bin"
+          class="lb-photo"
+        />
+        <h3>Smart Bin: Tong Sampah Otomatis</h3>
+        <p>
+          Tong sampah berbasis Arduino dengan sensor yang mendeteksi orang di
+          dekatnya. Tutupnya membuka sendiri saat kamu mendekat dan menutup lagi
+          setelah selesai, jadi tidak perlu menyentuh tutupnya.
+        </p>
+        <span class="project-type">Arduino · IoT Project</span>
+      </div>
+    </div>
+  </body>
 </html>
