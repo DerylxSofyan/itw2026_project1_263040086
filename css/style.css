@@ -398,33 +398,6 @@ section {
   letter-spacing: 1px;
   text-transform: uppercase;
 }
-.acc-head::after {
-  content: "+";
-  position: absolute;
-  top: 50%;
-  right: 0;
-  color: var(--text-muted);
-  font-size: 16px;
-  line-height: 1;
-  transform: translateY(-50%);
-  transition: transform 0.3s ease;
-}
-.acc-body {
-  max-height: 0;
-  overflow: hidden;
-  transition: max-height 0.35s ease;
-}
-.acc-toggle:checked ~ .acc-body {
-  max-height: 200px;
-}
-.acc-toggle:checked ~ .acc-head::after {
-  transform: translateY(-50%) rotate(45deg);
-}
-.acc-toggle:focus-visible ~ .acc-head {
-  outline: 2px solid var(--accent);
-  outline-offset: 4px;
-  border-radius: 6px;
-}
 
 /* Proyek + lightbox */
 .projects-grid,
