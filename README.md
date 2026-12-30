@@ -1,4 +1,4 @@
-# Web Portofolio Deryl Sofyan
+<img width="470" height="327" alt="image" src="https://github.com/user-attachments/assets/d9911911-b1f1-44a0-af4c-223b4bc5306c" /># Web Portofolio Deryl Sofyan
 
 - Nama : Deryl Sofyan
 - NIM : 263040086
@@ -18,5 +18,7 @@ Website Portofolio Deryl Sofyan bermodalkan HTML & CSS, isi dari web ini ada Lat
 ## AI Log (lihat Bagian 5)
 
 ## Bonus yang diklaim (lihat Bagian 8)
-- Dark mode: css/style.css, baris 120–160
+- Dark mode: css/style.css
 - Lighthouse
+- Formspree
+![Uploading image.png…]()
