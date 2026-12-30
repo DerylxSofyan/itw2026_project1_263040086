@@ -21,4 +21,5 @@ Website Portofolio Deryl Sofyan bermodalkan HTML & CSS, isi dari web ini ada Lat
 - Dark mode: css/style.css
 - Lighthouse
 - Formspree
+- Reduced Motion
 <img width="470" height="327" alt="image" src="https://github.com/user-attachments/assets/d9911911-b1f1-44a0-af4c-223b4bc5306c" />
